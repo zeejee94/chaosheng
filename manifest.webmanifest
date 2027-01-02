@@ -1,0 +1,22 @@
+{
+  "name": "潮生刃",
+  "short_name": "潮生刃",
+  "description": "浏览器里的武侠擂台：六位侠客、十件兵器、七座岛，宝匣里还藏着起爆符和大炮。最多八人联机，没网也能单机练武。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#0a1012",
+  "theme_color": "#0a1012",
+  "categories": ["games"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-mask.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "screenshots": [
+    { "src": "cover.jpg", "sizes": "1200x630", "type": "image/jpeg", "form_factor": "wide", "label": "潮生刃" },
+    { "src": "shot-phone.jpg", "sizes": "880x1912", "type": "image/jpeg", "form_factor": "narrow", "label": "手机上的擂台" }
+  ]
+}
